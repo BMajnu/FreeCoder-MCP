@@ -45,7 +45,7 @@
       "operatingSystem": "Windows 10, Windows 11",
       "softwareVersion": "2.2.0",
       "url": "https://bmajnu.github.io/FreeCoder-MCP/",
-      "downloadUrl": "https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe",
+      "downloadUrl": "https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.2.0.exe",
       "image": "https://bmajnu.github.io/FreeCoder-MCP/assets/favicon-192.png",
       "screenshot": "https://bmajnu.github.io/FreeCoder-MCP/screenshots/01-mission-control.png",
       "featureList": "Zero-credit AI coding, 37+ Windows MCP tools, Stateful PowerShell PTY, Surgical edit_block, Ripgrep search, Live Activity workspace, Plugins & Agent Skills Hub, Browser Extension v3.0.0",
@@ -81,7 +81,7 @@
         {
           "@type": "Question",
           "name": "How do I install Unified Terminal Commander on Windows?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Download and run UnifiedTerminalCommander-Setup-2.2.0.exe from the official GitHub Releases page (no admin rights required), start a Quick Tunnel or ngrok Free Static Domain in MCP Setup, copy your private MCP URL, and paste it into Gemini, Claude, ChatGPT, or Cursor." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Download and run FreeCoderMCP-Setup-2.2.0.exe from the official GitHub Releases page (no admin rights required), start a Quick Tunnel or ngrok Free Static Domain in MCP Setup, copy your private MCP URL, and paste it into Gemini, Claude, ChatGPT, or Cursor." }
         }
       ]
     }
@@ -132,24 +132,25 @@
     }
     .nav-inner {
       display: flex; align-items: center; justify-content: space-between;
-      height: 64px; gap: 16px;
+      height: 64px; gap: 14px;
     }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; white-space: nowrap; flex-shrink: 0; }
     .brand-icon {
       width: 34px; height: 34px; border-radius: 10px;
       background: linear-gradient(135deg, #0284c7, #2563eb, #4f46e5);
-      display: inline-flex; align-items: center; justify-content: center;
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
       box-shadow: 0 4px 14px rgba(37,99,235,0.4);
     }
-    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 13.5px; color: var(--muted); }
+    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 13.5px; color: var(--muted); white-space: nowrap; }
+    .nav-links a { white-space: nowrap; }
     .nav-links a:hover { color: #fff; }
-    .nav-right { display: flex; align-items: center; gap: 10px; }
+    .nav-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; white-space: nowrap; }
     .lang-switch {
       display: inline-flex; background: var(--surface); border: 1px solid var(--border);
-      border-radius: 999px; padding: 3px; gap: 2px;
+      border-radius: 999px; padding: 3px; gap: 2px; flex-shrink: 0;
     }
     .lang-btn {
-      border: none; background: transparent; color: var(--muted);
+      border: none; background: transparent; color: var(--muted); white-space: nowrap;
       padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 700; cursor: pointer;
     }
     .lang-btn.active { background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; }
@@ -158,7 +159,7 @@
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       padding: 12px 22px; border-radius: 10px; font-size: 14px; font-weight: 700;
-      border: 1px solid var(--border); background: var(--surface); color: #fff;
+      border: 1px solid var(--border); background: var(--surface); color: #fff; white-space: nowrap;
       cursor: pointer; transition: transform 0.12s, border-color 0.15s, background 0.15s;
     }
     .btn:hover { transform: translateY(-1px); border-color: var(--cyan); background: var(--surface-2); }
@@ -408,7 +409,7 @@
         <span class="brand-icon" style="background: transparent; box-shadow: 0 4px 14px rgba(56,189,248,0.28);">
           <img src="assets/favicon-48.png" alt="FreeCoder MCP Logo" width="34" height="34" style="border-radius: 9px; display: block;" />
         </span>
-        <span>FreeCoder MCP <small style="font-weight:600;color:var(--muted);font-size:12px;">(Unified Terminal Commander)</small></span>
+        <span>FreeCoder MCP</span>
       </a>
       <nav class="nav-links">
         <a href="#zero-cost" data-i18n="nav_zero">Zero-Credit Coding</a>
@@ -422,7 +423,7 @@
           <button id="btn-lang-en" type="button" class="lang-btn">EN</button>
           <button id="btn-lang-bn" type="button" class="lang-btn">বাংলা</button>
         </div>
-        <a class="btn btn-primary btn-sm" href="https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe" data-i18n="nav_dl">Download v2.2.0</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.2.0.exe" data-i18n="nav_dl">Download v2.2.0</a>
       </div>
     </div>
   </header>
@@ -437,7 +438,7 @@
         <h1 data-i18n="hero_title">Code Directly on Your Windows PC with Zero Credits &amp; Zero API Cost</h1>
         <p data-i18n="hero_sub">Stop burning $20–$200/month on AI IDE credits. Connect Google Gemini, AI Studio, Claude, ChatGPT, DeepSeek, Qwen, Kimi &amp; Grok directly to your local PowerShell terminal, codebase, Git, and live browser via native MCP.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe">
+          <a class="btn btn-primary" href="https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.2.0.exe">
             <span>&#11015;</span>
             <span data-i18n="cta_download">Download Windows Installer (v2.2.0)</span>
           </a>
@@ -550,7 +551,7 @@
           <div class="feat-card">
             <span class="step-badge">1</span>
             <h3 data-i18n="s1_t">Install &amp; Start Tunnel</h3>
-            <p data-i18n="s1_d">Run <code>UnifiedTerminalCommander-Setup-2.2.0.exe</code>, open <b>MCP Setup</b>, choose <b>Quick Tunnel</b> (instant, no signup) or <b>ngrok Free Static Domain</b>, and click <b>Start Tunnel</b>.</p>
+            <p data-i18n="s1_d">Run <code>FreeCoderMCP-Setup-2.2.0.exe</code>, open <b>MCP Setup</b>, choose <b>Quick Tunnel</b> (instant, no signup) or <b>ngrok Free Static Domain</b>, and click <b>Start Tunnel</b>.</p>
           </div>
           <div class="feat-card">
             <span class="step-badge">2</span>
@@ -637,7 +638,7 @@
       <p style="margin-top:8px;">
         <a href="https://github.com/BMajnu/UnifiedTerminalCommander-Releases" target="_blank" rel="noopener">GitHub Repository</a> &middot;
         <a href="https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/tag/v2.2.0" target="_blank" rel="noopener">v2.2.0 Release Notes</a> &middot;
-        <a href="https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe">Direct .EXE Download</a>
+        <a href="https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.2.0.exe">Direct .EXE Download</a>
       </p>
     </div>
   </footer>
@@ -698,7 +699,7 @@
         zoom_hint: 'Click image to zoom',
         qs_title: 'Get Started in 30 Seconds (3 Easy Steps)',
         qs_sub: 'No admin rights required. Works out of the box with Quick Tunnel or a free permanent ngrok static domain.',
-        s1_t: 'Install & Start Tunnel', s1_d: 'Run UnifiedTerminalCommander-Setup-2.2.0.exe, open MCP Setup, choose Quick Tunnel (instant, no signup) or ngrok Free Static Domain, and click Start Tunnel.',
+        s1_t: 'Install & Start Tunnel', s1_d: 'Run FreeCoderMCP-Setup-2.2.0.exe, open MCP Setup, choose Quick Tunnel (instant, no signup) or ngrok Free Static Domain, and click Start Tunnel.',
         s2_t: 'Copy Private MCP URL', s2_d: 'Click Copy URL to copy your encrypted https://.../mcp/<secret> endpoint. All local routes stay strictly blocked (403) over the tunnel.',
         s3_t: 'Connect AI Chat & Extension v3.0.0', s3_d: 'Paste the URL into Gemini / Claude / ChatGPT / Cursor -> Add MCP Server, and load Extension v3.0.0 from %LOCALAPPDATA%\\UnifiedTerminalCommander\\light-mcp-extension.',
         dev_sec_title: 'Developer & Organization',
@@ -729,7 +730,7 @@
         zoom_hint: 'জুম করতে ক্লিক করুন',
         qs_title: 'মাত্র ৩০ সেকেন্ডে শুরু করুন (৩টি সহজ ধাপ)',
         qs_sub: 'কোনো অ্যাডমিন পারমিশন লাগে না। Quick Tunnel অথবা ফ্রি ngrok স্ট্যাটিক ডোমেইন দিয়ে সাথে সাথেই কাজ শুরু করুন।',
-        s1_t: 'ইনস্টল করুন ও টানেল চালু করুন', s1_d: 'UnifiedTerminalCommander-Setup-2.2.0.exe রান করুন, MCP Setup পেজে যান, Quick Tunnel (লগইন লাগবে না) বা ngrok Free Static Domain বেছে Start Tunnel ক্লিক করুন।',
+        s1_t: 'ইনস্টল করুন ও টানেল চালু করুন', s1_d: 'FreeCoderMCP-Setup-2.2.0.exe রান করুন, MCP Setup পেজে যান, Quick Tunnel (লগইন লাগবে না) বা ngrok Free Static Domain বেছে Start Tunnel ক্লিক করুন।',
         s2_t: 'প্রাইভেট MCP URL কপি করুন', s2_d: 'Copy URL ক্লিক করে আপনার এনক্রিপ্টেড https://.../mcp/<secret> লিংকটি কপি করুন। টানেলে বাকি সব লোকাল রুট সুরক্ষিত (403) থাকে।',
         s3_t: 'AI চ্যাট ও এক্সটেনশন v3.0.0 যুক্ত করুন', s3_d: 'Gemini / Claude / ChatGPT / Cursor-এ Add MCP Server-এ URL পেস্ট করুন এবং %LOCALAPPDATA%\\UnifiedTerminalCommander\\light-mcp-extension থেকে এক্সটেনশন v3.0.0 লোড করুন।',
         dev_sec_title: 'ডেভেলপার ও প্রতিষ্ঠান',
