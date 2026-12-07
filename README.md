@@ -2,12 +2,12 @@
   <img src="docs/assets/favicon-192.png" alt="FreeCoder MCP Logo" width="92" />
   <h1>FreeCoder MCP</h1>
   <p><strong>Free Zero-Credit AI Coding &amp; Motion-Graphics MCP Host for Windows</strong></p>
-  <p><em>Desktop App <code>v2.2.0</code> &bull; Browser Bridge Extension <code>v3.0.0</code> &bull; Powered by TechZone IT</em></p>
+  <p><em>Desktop App <code>v2.3.0</code> &bull; Browser Bridge Extension <code>v3.0.0</code> &bull; Powered by TechZone IT</em></p>
 
   <p>
     <a href="https://bmajnu.github.io/FreeCoder-MCP/"><img src="https://img.shields.io/badge/Website-EN%20%7C%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website" /></a>
-    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.2.0.exe"><img src="https://img.shields.io/badge/Download-FreeCoderMCP--Setup--2.2.0.exe-16a34a?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer" /></a>
-    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases"><img src="https://img.shields.io/badge/Release-v2.2.0-4f46e5?style=for-the-badge" alt="Release v2.2.0" /></a>
+    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.3.0.exe"><img src="https://img.shields.io/badge/Download-FreeCoderMCP--Setup--2.3.0.exe-16a34a?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer" /></a>
+    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases"><img src="https://img.shields.io/badge/Release-v2.3.0-4f46e5?style=for-the-badge" alt="Release v2.3.0" /></a>
     <a href="https://github.com/BMajnu"><img src="https://img.shields.io/badge/Developer-BMajnu-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Developer BMajnu" /></a>
   </p>
 
@@ -28,7 +28,7 @@ Stop burning **$20–$200/month** on paid AI IDE credits or API fees. **FreeCode
 | **Ultra-Fast Live Browser (`v3.0.0`)** | Cached CDP sessions, single-IPC DOM waits, and event-driven tab control over live Chrome/Brave/Edge. |
 | **AI & Manual `.ZIP` Plugin Hub** | Install MCP plugins and Agent Skills from `.zip` archives or local codebases in one click. |
 | **Gemini Smart Controls** | Optional **Pre-Send Model Lock** (strict zero-touch when OFF) + **Auto-Continue on Tool-Call Limit**. |
-| **Zero-Admin Windows Setup** | Single-file `FreeCoderMCP-Setup-2.2.0.exe` installer — installs cleanly in 30 seconds without admin rights. |
+| **Zero-Admin Windows Setup** | Single-file `FreeCoderMCP-Setup-2.3.0.exe` installer — installs cleanly in 30 seconds without admin rights. |
 
 ---
 
@@ -38,7 +38,7 @@ Stop burning **$20–$200/month** on paid AI IDE credits or API fees. **FreeCode
 
 - **ফ্রিতে সম্পূর্ণ সফটওয়্যার ডেভেলপমেন্ট:** AI সরাসরি আপনার `C:\`, `D:\`, `G:\` ড্রাইভের ফাইল পড়া/এডিট করা, PowerShell কমান্ড চালানো, Git চেক করা ও ব্রাউজার টেস্ট করবে।
 - **ফ্রিতে AI ভিডিও ও মোশন গ্রাফিক্স:** Remotion, Python ও FFmpeg ব্যবহার করে সরাসরি আপনার পিসিতে ভিডিও ও অ্যানিমেশন রেন্ডার করাতে পারবেন—কোনো ভিডিও ক্রেডিট ছাড়াই।
-- **সহজ ইনস্টলেশন:** নিচের বাটন থেকে `FreeCoderMCP-Setup-2.2.0.exe` ডাউনলোড করে ইনস্টল করুন এবং এক্সটেনশন লোড করলেই কাজ শুরু!
+- **সহজ ইনস্টলেশন:** নিচের বাটন থেকে `FreeCoderMCP-Setup-2.3.0.exe` ডাউনলোড করে ইনস্টল করুন এবং এক্সটেনশন লোড করলেই কাজ শুরু!
 
 👉 **পূর্ণাঙ্গ বাংলা ও ইংরেজি গাইড দেখুন:** [https://bmajnu.github.io/FreeCoder-MCP/?lang=bn](https://bmajnu.github.io/FreeCoder-MCP/?lang=bn)
 
@@ -46,7 +46,7 @@ Stop burning **$20–$200/month** on paid AI IDE credits or API fees. **FreeCode
 
 ## Quick 3-Step Setup
 
-1. **Download & Install:** Run [FreeCoderMCP-Setup-2.2.0.exe](https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.2.0.exe) (no administrator privileges required).
+1. **Download & Install:** Run [FreeCoderMCP-Setup-2.3.0.exe](https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.3.0.exe) (no administrator privileges required).
 2. **Connect Your AI:** Open **MCP Setup** in FreeCoder MCP, start a Quick Tunnel (or Local MCP), and paste your private URL into Gemini, Claude, ChatGPT, or Cursor — or load the auto-synced **FreeCoder MCP Bridge** browser extension.
 3. **Start Building:** Ask your AI to inspect files, edit code, run builds, or render videos directly on your Windows PC.
 
