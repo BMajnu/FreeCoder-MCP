@@ -1,0 +1,8 @@
+# FreeCoder MCP (formerly Unified Terminal Commander)
+
+> Free Zero-Credit AI Coding & Motion-Graphics MCP Host for Windows (App v2.2.0 + Browser Bridge Extension v3.0.0) by Badiuzzaman Majnu (TechZone IT).
+
+- Official Website (EN / à¦¬à¦¾à¦‚à¦²à¦¾): https://bmajnu.github.io/FreeCoder-MCP/
+- GitHub Repository: https://github.com/BMajnu/FreeCoder-MCP
+- Windows Installer Download: https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe
+- Developer: Badiuzzaman Majnu (https://github.com/BMajnu) â€” TechZone IT, Aditmari, Lalmonirhat, Bangladesh.

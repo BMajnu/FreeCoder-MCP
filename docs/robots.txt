@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bmajnu.github.io/FreeCoder-MCP/sitemap.xml
