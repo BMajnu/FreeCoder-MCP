@@ -2,12 +2,12 @@
   <img src="docs/assets/favicon-192.png" alt="FreeCoder MCP Logo" width="92" />
   <h1>FreeCoder MCP</h1>
   <p><strong>Free Zero-Credit AI Coding, Persistent Memory &amp; Master AI Video MCP Host for Windows</strong></p>
-  <p><em>Desktop App <code>v2.4.2</code> &bull; 43 Native MCP Tools &bull; Browser Bridge Extension <code>v3.0.0</code> &bull; Powered by TechZone IT</em></p>
+  <p><em>Desktop App <code>v2.4.3</code> &bull; 43 Native MCP Tools &bull; Browser Bridge Extension <code>v3.0.0</code> &bull; Powered by TechZone IT</em></p>
 
   <p>
     <a href="https://bmajnu.github.io/FreeCoder-MCP/"><img src="https://img.shields.io/badge/Website-EN%20%7C%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website" /></a>
-    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.4.2.exe"><img src="https://img.shields.io/badge/Download-FreeCoderMCP--Setup--2.4.2.exe-16a34a?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer" /></a>
-    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases"><img src="https://img.shields.io/badge/Release-v2.4.2-4f46e5?style=for-the-badge" alt="Release v2.4.2" /></a>
+    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.4.3.exe"><img src="https://img.shields.io/badge/Download-FreeCoderMCP--Setup--2.4.3.exe-16a34a?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer" /></a>
+    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases"><img src="https://img.shields.io/badge/Release-v2.4.3-4f46e5?style=for-the-badge" alt="Release v2.4.3" /></a>
     <a href="https://github.com/BMajnu"><img src="https://img.shields.io/badge/Developer-BMajnu-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Developer BMajnu" /></a>
   </p>
 
@@ -17,7 +17,7 @@
 
 ---
 
-## What's New in `v2.4.2`
+## What's New in `v2.4.3`
 
 - **Gemini Auto-Allow (`Always allow`) & Zero-Race Stop Guard (Extension `v3.0.0`):** Automatically clicks `Always allow` (with fallback to `Allow once` and CDP `TRUSTED_CLICK` retry across Shadow DOM) on Gemini's native MCP permission cards when Auto/Full-Auto is enabled, while strictly blacklisting `Don't allow` / `Review permissions`. Hardened Auto-Continue with a zero-race Stop-button guard so submitted follow-up prompts are never accidentally cancelled.
 - **Anti-Amnesia Recall & Cloud Sandbox vs. Local PC Target Routing:** Enforces full conversation-history, `plan.md`, and `manage_memory` review on every turn, and preserves the user's explicit execution/render target (Cloud Sandbox vs. Local Windows PC) with clean bidirectional file sync.
@@ -35,15 +35,15 @@ Stop burning **$20–$200/month** on paid AI IDE credits or API fees. **FreeCode
 | Capability | What You Get (100% Zero-Credit) |
 | :--- | :--- |
 | **Zero-Credit AI Coding** | Connect 23+ web AI platforms directly to **43 native Windows MCP tools** with `$0` API cost. |
-| **Persistent Agent Memory (`v2.4.2`)** | Two-tier `manage_memory` store: cheap summary `list` scan -> selective full-Markdown `get` expand across all projects. |
+| **Persistent Agent Memory (`v2.4.3`)** | Two-tier `manage_memory` store: cheap summary `list` scan -> selective full-Markdown `get` expand across all projects. |
 | **Master AI Video & Motion Graphics** | 4-Mode Hybrid/Local/Sandbox pipeline, built-in Media Sniffer, `screen_record`, Remotion & FFmpeg rendering. |
 | **Ultra-Fast Live Browser (`v3.0.0`)** | Cached CDP sessions, single-IPC DOM waits, `webRequest` media sniffer, and event-driven tab control over Chrome/Brave/Edge. |
 | **AI & Manual `.ZIP` Plugin Hub** | Install MCP plugins and Agent Skills from `.zip` archives or local codebases in one click. |
-| **Zero-Admin Windows Setup** | Single-file `FreeCoderMCP-Setup-2.4.2.exe` installer — installs cleanly in 30 seconds without admin rights. |
+| **Zero-Admin Windows Setup** | Single-file `FreeCoderMCP-Setup-2.4.3.exe` installer — installs cleanly in 30 seconds without admin rights. |
 
 ---
 
-## 🇧🇩 বাংলা পরিচিতি (`v2.4.2` — Zero-Credit AI Coding, Persistent Memory ও AI ভিডিও)
+## 🇧🇩 বাংলা পরিচিতি (`v2.4.3` — Zero-Credit AI Coding, Persistent Memory ও AI ভিডিও)
 
 **FreeCoder MCP** হলো সম্পূর্ণ ফ্রি ও ওপেন-সোর্স Windows MCP Host এবং ব্রাউজার এক্সটেনশন—যার মাধ্যমে আপনি কোনো API খরচ বা পেইড IDE ক্রেডিট ছাড়াই আপনার সাধারণ **Gemini, Claude, ChatGPT, DeepSeek বা Qwen** ব্যবহার করে সরাসরি আপনার পিসিতে কোডিং, অটোমেশন ও প্রফেশনাল AI ভিডিও প্রোডাকশন করতে পারবেন।
 
@@ -52,7 +52,7 @@ Stop burning **$20–$200/month** on paid AI IDE credits or API fees. **FreeCode
 - **জিরো-ডায়ালগ ফাইল আপলোড (`browser_control` `upload_file`):** Windows File Explorer পপআপ ছাড়াই সরাসরি Gemini/ChatGPT চ্যাটে লোকাল ফাইল আপলোড ও প্রিভিউ কমপ্লিশন ভেরিফিকেশন।
 - **নতুন Persistent Two-Tier Memory (`manage_memory`):** যেকোনো প্রোজেক্ট বা কাজের নতুন আবিষ্কার, ফিক্স ও ওয়ার্কফ্লো স্থায়ীভাবে সেভ থাকবে—এজেন্ট প্রথমে হালকা সামারি লিস্ট দেখবে এবং প্রয়োজনে নির্দিষ্ট মেমোরির ফুল Markdown ডক এক্সপ্যান্ড করে রিইউজ করবে।
 - **৪৩টি নেটিভ Windows MCP টুল:** AI সরাসরি আপনার `C:\`, `D:\`, `G:\` ড্রাইভের ফাইল এডিট, PowerShell কমান্ড, Git, স্ক্রিন রেকর্ডিং ও লাইভ ব্রাউজার অটোমেশন করবে।
-- **সহজ ইনস্টলেশন:** নিচের বাটন থেকে `FreeCoderMCP-Setup-2.4.2.exe` ডাউনলোড করে ইনস্টল করলেই কাজ শুরু!
+- **সহজ ইনস্টলেশন:** নিচের বাটন থেকে `FreeCoderMCP-Setup-2.4.3.exe` ডাউনলোড করে ইনস্টল করলেই কাজ শুরু!
 
 👉 **পূর্ণাঙ্গ বাংলা ও ইংরেজি গাইড দেখুন:** [https://bmajnu.github.io/FreeCoder-MCP/?lang=bn](https://bmajnu.github.io/FreeCoder-MCP/?lang=bn)
 
@@ -60,7 +60,7 @@ Stop burning **$20–$200/month** on paid AI IDE credits or API fees. **FreeCode
 
 ## Quick 3-Step Setup
 
-1. **Download & Install:** Run [FreeCoderMCP-Setup-2.4.2.exe](https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.4.2.exe) (no administrator privileges required).
+1. **Download & Install:** Run [FreeCoderMCP-Setup-2.4.3.exe](https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.4.3.exe) (no administrator privileges required).
 2. **Connect Your AI:** Open **MCP Setup** in FreeCoder MCP, start a Quick Tunnel or free permanent ngrok domain, and paste your private URL into Gemini, Claude, ChatGPT, or Cursor — or load the auto-synced **FreeCoder MCP Bridge** browser extension.
 3. **Start Building:** Ask your AI to inspect files, edit code, recall/save persistent memories, run builds, or render videos directly on your Windows PC.
 
