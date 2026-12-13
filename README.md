@@ -19,13 +19,12 @@
 
 ## What's New in `v2.4.2`
 
-- **Global Two-Tier Persistent Memory System (`manage_memory` / `mem`):** Agents can now scan compact 1-line summaries of all saved discoveries, fixes, workflows, and architecture notes via `action:"list"` (minimal token cost), selectively expand any full detailed Markdown doc via `action:"get"`, and proactively capture reusable learnings via `action:"save"` (with incremental `append:true`). Promoted to **Section 3** of the Native MCP System Instructions for all tasks.
-- **43 Native Windows MCP Tools:** Expanded full suite including `manage_memory`, `screen_record`, `media_download`, `media_stock_search`, `export_chat_media`, `media_workflow`, and `browser_control` built-in Media Sniffer (`media_list`, `fetch_media`, `download_media`).
-- **Master AI Video Production & Creative Elevation Engine (Section 9):**
-  - Expanded **Q1–Q6 Pre-Production Gate** (Execution Mode/Render Target, Media Elements across 10 Browser AI Video providers, Music/Song, Editorial Subtitle/Typography Style, Chapter Pill & Logo/Watermark, and optional 5-Style Sample Frame Preview).
-  - **Creative Elevation & Continuous Innovation Mandate:** Treats baseline production rules as a minimum quality floor — never a creative ceiling.
-  - Enforces editorial display typography (zero flat bottom subtitle boxes), smooth `30fps+` sub-pixel motion & documentary staging (zero bare static zooms), monotonic trailing-tail transitions (zero video double-start), 100% natural human voiceover, and 7-gate Self-Watch QA.
-- **Zero-Bloat Media Transfer & Built-in Sniffer:** Streams local video/audio/ZIP files via signed `mediaTransferUrls` (zero base64 token bloat), plus silent `chrome.downloads` (`saveAs:false`) and 1080p Save-Dialog auto-confirmation.
+- **Gemini Auto-Allow (`Always allow`) & Zero-Race Stop Guard (Extension `v3.0.0`):** Automatically clicks `Always allow` (with fallback to `Allow once` and CDP `TRUSTED_CLICK` retry across Shadow DOM) on Gemini's native MCP permission cards when Auto/Full-Auto is enabled, while strictly blacklisting `Don't allow` / `Review permissions`. Hardened Auto-Continue with a zero-race Stop-button guard so submitted follow-up prompts are never accidentally cancelled.
+- **Anti-Amnesia Recall & Cloud Sandbox vs. Local PC Target Routing:** Enforces full conversation-history, `plan.md`, and `manage_memory` review on every turn, and preserves the user's explicit execution/render target (Cloud Sandbox vs. Local Windows PC) with clean bidirectional file sync.
+- **On-Demand Modular AI Video Production Skill (`video-production` v11):** Moved the full Studio Deterministic Kinetic Video Engine (zero-box `#FACC15` GPU subtitles, procedural inline SVG + deterministic Lottie, 3-track studio sound design with `-14 dB` to `-13 dB` active RMS SFX, `480p` -> `1080p` QA gate, and 4-mode Cloud/Local routing) into an on-demand `load_skill({ skillId: "video-production" })` module so base coding prompts stay lean.
+- **Zero-Dialog Native CDP File Upload (`browser_control` `upload_file`):** Uploads local images, videos, PDFs, or archives straight into Gemini/ChatGPT/AI Studio chat inputs via CDP `DOM.setFileInputFiles` + `Page.setInterceptFileChooserDialog` (zero Windows File Explorer popup) with automatic upload-preview completion verification.
+- **Global Two-Tier Persistent Memory System (`manage_memory` / `mem`):** Agents scan compact 1-line summaries via `action:"list"` (minimal token cost), selectively expand full Markdown docs via `action:"get"`, and proactively save reusable discoveries via `action:"save"`.
+- **43 Native Windows MCP Tools & Built-in Media Sniffer:** Full suite including `manage_memory`, `screen_record`, `media_download`, `media_stock_search`, `export_chat_media`, `media_workflow`, signed zero-bloat `mediaTransferUrls`, and `browser_control` (`media_list`, `fetch_media`, `download_media`, `upload_file`).
 
 ---
 
@@ -48,9 +47,11 @@ Stop burning **$20–$200/month** on paid AI IDE credits or API fees. **FreeCode
 
 **FreeCoder MCP** হলো সম্পূর্ণ ফ্রি ও ওপেন-সোর্স Windows MCP Host এবং ব্রাউজার এক্সটেনশন—যার মাধ্যমে আপনি কোনো API খরচ বা পেইড IDE ক্রেডিট ছাড়াই আপনার সাধারণ **Gemini, Claude, ChatGPT, DeepSeek বা Qwen** ব্যবহার করে সরাসরি আপনার পিসিতে কোডিং, অটোমেশন ও প্রফেশনাল AI ভিডিও প্রোডাকশন করতে পারবেন।
 
+- **অটো-এলাও (`Always allow`) ও জিরো-রেস Stop গার্ড:** Gemini-এর MCP পারমিশন কার্ডে অটোমেটিক `Always allow` ক্লিক (Shadow DOM ও CDP ক্লিক সাপোর্টসহ) এবং অটো-কন্টিনিউ করার পর দুর্ঘটনাবশত Stop বাটনে ক্লিক পড়া সম্পূর্ণ বন্ধ করা হয়েছে।
+- **Anti-Amnesia কনটেক্সট ও অন-ডিমান্ড `video-production` স্কিল:** প্রতি টার্নের আগে পূর্বের চ্যাট হিস্ট্রি, `plan.md` ও `manage_memory` রিভিউ নিশ্চিত করা হয়েছে, Cloud Sandbox বনাম Local PC টার্গেট রাউটিং যোগ হয়েছে এবং ভারী AI ভিডিও ইঞ্জিন (v11) অন-ডিমান্ড স্কিলে (`load_skill`) সরানো হয়েছে।
+- **জিরো-ডায়ালগ ফাইল আপলোড (`browser_control` `upload_file`):** Windows File Explorer পপআপ ছাড়াই সরাসরি Gemini/ChatGPT চ্যাটে লোকাল ফাইল আপলোড ও প্রিভিউ কমপ্লিশন ভেরিফিকেশন।
 - **নতুন Persistent Two-Tier Memory (`manage_memory`):** যেকোনো প্রোজেক্ট বা কাজের নতুন আবিষ্কার, ফিক্স ও ওয়ার্কফ্লো স্থায়ীভাবে সেভ থাকবে—এজেন্ট প্রথমে হালকা সামারি লিস্ট দেখবে এবং প্রয়োজনে নির্দিষ্ট মেমোরির ফুল Markdown ডক এক্সপ্যান্ড করে রিইউজ করবে।
 - **৪৩টি নেটিভ Windows MCP টুল:** AI সরাসরি আপনার `C:\`, `D:\`, `G:\` ড্রাইভের ফাইল এডিট, PowerShell কমান্ড, Git, স্ক্রিন রেকর্ডিং ও লাইভ ব্রাউজার অটোমেশন করবে।
-- **প্রফেশনাল AI ভিডিও ও মোশন গ্রাফিক্স ইঞ্জিন:** Pre-Production Gate (Q1–Q6), এডিটোরিয়াল টাইপোগ্রাফি, ডকুমেন্টারি ভিজ্যুয়াল ক্রাফট, বিল্ট-ইন Media Sniffer, Remotion ও FFmpeg দিয়ে সরাসরি পিসিতে বা হাইব্রিড মোডে ভিডিও রেন্ডার করুন—কোনো অতিরিক্ত ক্রেডিট ছাড়াই।
 - **সহজ ইনস্টলেশন:** নিচের বাটন থেকে `FreeCoderMCP-Setup-2.4.2.exe` ডাউনলোড করে ইনস্টল করলেই কাজ শুরু!
 
 👉 **পূর্ণাঙ্গ বাংলা ও ইংরেজি গাইড দেখুন:** [https://bmajnu.github.io/FreeCoder-MCP/?lang=bn](https://bmajnu.github.io/FreeCoder-MCP/?lang=bn)
