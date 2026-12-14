@@ -2,12 +2,12 @@
   <img src="docs/assets/favicon-192.png" alt="FreeCoder MCP Logo" width="92" />
   <h1>FreeCoder MCP</h1>
   <p><strong>Free Zero-Credit AI Coding, Persistent Memory &amp; Master AI Video MCP Host for Windows</strong></p>
-  <p><em>Desktop App <code>v2.4.5</code> &bull; 43 Native MCP Tools &bull; Browser Bridge Extension <code>v3.0.0</code> &bull; Powered by TechZone IT</em></p>
+  <p><em>Desktop App <code>v2.4.6</code> &bull; 43 Native MCP Tools &bull; Browser Bridge Extension <code>v3.0.0</code> &bull; Powered by TechZone IT</em></p>
 
   <p>
     <a href="https://bmajnu.github.io/FreeCoder-MCP/"><img src="https://img.shields.io/badge/Website-EN%20%7C%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website" /></a>
-    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.4.5.exe"><img src="https://img.shields.io/badge/Download-FreeCoderMCP--Setup--2.4.5.exe-16a34a?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer" /></a>
-    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases"><img src="https://img.shields.io/badge/Release-v2.4.5-4f46e5?style=for-the-badge&logo=github&logoColor=white" alt="Release v2.4.5" /></a>
+    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.4.6.exe"><img src="https://img.shields.io/badge/Download-FreeCoderMCP--Setup--2.4.6.exe-16a34a?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer" /></a>
+    <a href="https://github.com/BMajnu/FreeCoder-MCP/releases"><img src="https://img.shields.io/badge/Release-v2.4.6-4f46e5?style=for-the-badge&logo=github&logoColor=white" alt="Release v2.4.6" /></a>
     <a href="https://github.com/BMajnu"><img src="https://img.shields.io/badge/Developer-BMajnu-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Developer BMajnu" /></a>
   </p>
 
@@ -17,13 +17,13 @@
 
 ---
 
-## What's New in `v2.4.5`
+## What's New in `v2.4.6`
 
-- **Mandatory 2-Phase Plan Overwrite & Auto-Archive (Even for 1-Step Tasks):** `update_plan` (`action: "set"` / `"create"`) automatically backs up any previous non-empty `plan.md` to `%LOCALAPPDATA%\UnifiedTerminalCommander\plan-archive\<projectSlug>\` before overwriting, returns `archivedPreviousPlan` + `memoryReminder`, supports `action: "add"`, and enforces **Pre-Plan -> Grounding -> Final Execution Plan** so the floating HUD never gets stuck on an old `100%` completed plan.
-- **Server-Side Runtime Memory & Plan Workflow Guard (`manage_memory` + `update_plan`):** Live per-session runtime guards actively nudge connected agents (`[WORKFLOW GUARD — RECALL MEMORY]`, `[WORKFLOW GUARD — PRE-PLAN REQUIRED]`, `[WORKFLOW GUARD — SAVE TO MEMORY]`) so persistent memory recall/save and plan tracking happen reliably on every task.
-- **Built-In On-Demand `ui-design` Skill (`load_skill({ skillId: "ui-design" })` + `ui_design_guide`):** Added the full Lead UI/UX Architect & Google Stitch-First Design System Engineering Prompt alongside `video-production` (v11) and `audio-production` (v1).
-- **Full Google Stitch (`stitch.google.com` & `stitch.withgoogle.com`) Browser Bridge Support (Extension `v3.0.0`):** Full content-script injection, floating HUD, Shadow DOM composer/Generate/Stop detection, origin-guard allowlisting, and desktop UI badge support across both `https://stitch.google.com/*` and `https://stitch.withgoogle.com/*`.
-- **Verified Quality:** 35/35 unit tests, 5/5 integration guardrails, and 5/5 live behavioral tests passing.
+- **Fixed `[FREECODER_AUTO_CONTINUE]` Detached-DOM Bug & Universal Multilingual Guideline-Refusal Recovery:** Preserves block newlines on detached DOM clones, handles trailing Gemini UI badges (`Complete`, `Done`, `<FollowUp>` cards), detects `custom_mcp_sybill_policy` & Bengali policy-reset notices, and adds a 2-layer language-agnostic guideline refusal detector (`a[href*="policy-guidelines" i]` DOM link + multilingual core-keyword concept matching) with 5x connector-bound recovery retries.
+- **Automatic Post-Upload Composer Auto-Send + Zero-CDP `DataTransfer` Fallback:** `attach_media_to_chat` and `browser_control` (`action: "upload_file"`, `targetChat: true`, `autoSend: true`) auto-target the active AI chat tab, fall back cleanly to Zero-CDP `DataTransfer` injection when Chrome debugger attach is blocked, and automatically click **Send** once the active AI reply finishes (`[FREECODER_AUTO_SEND]`).
+- **Server-First Media Transfer (`HTTP 206 Range` + MCP `resources/read` + Native `audio`):** Upgraded `/mcp/<secret>/media/<token>` with HTTP `206 Partial Content` Range streaming & CORS, implemented MCP `resources/list` / `resources/read` (`freecoder-media:///<token>`), native `audio` blocks (`<=3 MB`), and `resource_link` items — using direct server streaming on Cloudflare/custom tunnels with automatic composer + Auto-Send fallback on `ngrok-free.dev`.
+- **Website/Policy Block Resilience & Zero Silent Shortcuts:** Added Shadow DOM piercing (`snapshot`/`click`/`type`), `dismiss_overlays`, 25-step `continueOnError` `batch` execution in `browser_control`, and strict **100% Exact User Instruction Fulfillment & Zero Silent Shortcuts** rules across Native MCP and Offline system prompts.
+- **Verified Quality:** 39/39 unit tests (15 suites), 5/5 integration guardrails, and 5/5 live behavioral tests passing.
 
 ---
 
@@ -34,15 +34,15 @@ Stop burning **$20–$200/month** on paid AI IDE credits or API fees. **FreeCode
 | Capability | What You Get (100% Zero-Credit) |
 | :--- | :--- |
 | **Zero-Credit AI Coding** | Connect 23+ web AI platforms directly to **43 native Windows MCP tools** with `$0` API cost. |
-| **Persistent Agent Memory (`v2.4.5`)** | Two-tier `manage_memory` store: cheap summary `list` scan -> selective full-Markdown `get` expand across all projects. |
+| **Persistent Agent Memory (`v2.4.6`)** | Two-tier `manage_memory` store: cheap summary `list` scan -> selective full-Markdown `get` expand across all projects. |
 | **Master AI Video & Studio Audio** | On-demand `video-production` (v11) & `audio-production` (v1) skills, 4-Mode Hybrid/Local/Sandbox pipeline, Media Sniffer, `screen_record`, Remotion & FFmpeg rendering. |
 | **Ultra-Fast Live Browser (`v3.0.0`)** | Cached CDP sessions, single-IPC DOM waits, `webRequest` media sniffer, and event-driven tab control over Chrome/Brave/Edge. |
 | **AI & Manual `.ZIP` Plugin Hub** | Install MCP plugins and Agent Skills from `.zip` archives or local codebases in one click. |
-| **Zero-Admin Windows Setup** | Single-file `FreeCoderMCP-Setup-2.4.5.exe` installer — installs cleanly in 30 seconds without admin rights. |
+| **Zero-Admin Windows Setup** | Single-file `FreeCoderMCP-Setup-2.4.6.exe` installer — installs cleanly in 30 seconds without admin rights. |
 
 ---
 
-## 🇧🇩 বাংলা পরিচিতি (`v2.4.5` — Zero-Credit AI Coding, Persistent Memory, AI ভিডিও ও অডিও)
+## 🇧🇩 বাংলা পরিচিতি (`v2.4.6` — Zero-Credit AI Coding, Persistent Memory, AI ভিডিও ও অডিও)
 
 **FreeCoder MCP** হলো সম্পূর্ণ ফ্রি ও ওপেন-সোর্স Windows MCP Host এবং ব্রাউজার এক্সটেনশন—যার মাধ্যমে আপনি কোনো API খরচ বা পেইড IDE ক্রেডিট ছাড়াই আপনার সাধারণ **Gemini, Claude, ChatGPT, DeepSeek বা Qwen** ব্যবহার করে সরাসরি আপনার পিসিতে কোডিং, অটোমেশন ও প্রফেশনাল AI ভিডিও এবং স্টুডিও অডিও প্রোডাকশন করতে পারবেন।
 
@@ -51,7 +51,7 @@ Stop burning **$20–$200/month** on paid AI IDE credits or API fees. **FreeCode
 - **অটো-CDP `attach_media_to_chat` ও জিরো-ডায়ালগ ফাইল আপলোড:** রিমোট মোডে `attach_media_to_chat` কল করলেই Chrome/Brave ব্রিজের মাধ্যমে লোকাল মিডিয়া/ZIP ফাইল সরাসরি Gemini চ্যাট কম্পোজারে আপলোড হয় (কোনো File Explorer পপআপ ছাড়াই) এবং সত্যিকারের আপলোড স্ট্যাটাস রিপোর্ট করে।
 - **Anti-Amnesia কনটেক্সট ও অন-ডিমান্ড `video-production` (v11) স্কিল:** প্রতি টার্নের আগে পূর্বের চ্যাট হিস্ট্রি, `plan.md` ও `manage_memory` রিভিউ নিশ্চিত করা হয়েছে এবং Cloud Sandbox বনাম Local PC টার্গেট রাউটিং যুক্ত আছে।
 - **Persistent Two-Tier Memory (`manage_memory`) ও ৪৩টি নেটিভ Windows MCP টুল:** স্থায়ী মেমোরি, `C:\`, `D:\`, `G:\` ফাইল এডিট, PowerShell, Git, স্ক্রিন রেকর্ডিং ও লাইভ ব্রাউজার অটোমেশন।
-- **সহজ ইনস্টলেশন:** নিচের বাটন থেকে `FreeCoderMCP-Setup-2.4.5.exe` ডাউনলোড করে ইনস্টল করলেই কাজ শুরু!
+- **সহজ ইনস্টলেশন:** নিচের বাটন থেকে `FreeCoderMCP-Setup-2.4.6.exe` ডাউনলোড করে ইনস্টল করলেই কাজ শুরু!
 
 👉 **পূর্ণাঙ্গ বাংলা ও ইংরেজি গাইড দেখুন:** [https://bmajnu.github.io/FreeCoder-MCP/?lang=bn](https://bmajnu.github.io/FreeCoder-MCP/?lang=bn)
 
@@ -59,7 +59,7 @@ Stop burning **$20–$200/month** on paid AI IDE credits or API fees. **FreeCode
 
 ## Quick 3-Step Setup
 
-1. **Download & Install:** Run [FreeCoderMCP-Setup-2.4.5.exe](https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.4.5.exe) (no administrator privileges required).
+1. **Download & Install:** Run [FreeCoderMCP-Setup-2.4.6.exe](https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.4.6.exe) (no administrator privileges required).
 2. **Connect Your AI:** Open **MCP Setup** in FreeCoder MCP, start a Quick Tunnel or free permanent ngrok domain, and paste your private URL into Gemini, Claude, ChatGPT, or Cursor — or load the auto-synced **FreeCoder MCP Bridge** browser extension.
 3. **Start Building:** Ask your AI to inspect files, edit code, recall/save persistent memories, run builds, or render videos directly on your Windows PC.
 
